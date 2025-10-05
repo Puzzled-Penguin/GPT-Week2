@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitHub\\GPT-Week2\\Seconds to hours, minutes and seconds\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{76FEC6C8-4CC4-41C7-90AE-1D6BCEEABF0F}|Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.vcxproj|E:\\GitHub\\GPT-Week2\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{76FEC6C8-4CC4-41C7-90AE-1D6BCEEABF0F}|Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.vcxproj|solutionrelative:Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Seconds to hours, minutes and seconds.cpp",
+              "DocumentMoniker": "E:\\GitHub\\GPT-Week2\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp",
+              "RelativeDocumentMoniker": "Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp",
+              "ToolTip": "E:\\GitHub\\GPT-Week2\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp",
+              "RelativeToolTip": "Seconds to hours, minutes and seconds\\Seconds to hours, minutes and seconds.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T15:14:36.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

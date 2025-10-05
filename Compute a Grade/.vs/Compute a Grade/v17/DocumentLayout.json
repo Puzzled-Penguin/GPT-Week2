@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitHub\\GPT-Week2\\Compute a Grade\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{53205C2E-AA5E-428B-907D-E6FB2DABFE71}|Compute a Grade\\Compute a Grade.vcxproj|E:\\GitHub\\GPT-Week2\\Compute a Grade\\Compute a Grade\\Compute a Grade.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{53205C2E-AA5E-428B-907D-E6FB2DABFE71}|Compute a Grade\\Compute a Grade.vcxproj|solutionrelative:Compute a Grade\\Compute a Grade.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Compute a Grade.cpp",
+              "DocumentMoniker": "E:\\GitHub\\GPT-Week2\\Compute a Grade\\Compute a Grade\\Compute a Grade.cpp",
+              "RelativeDocumentMoniker": "Compute a Grade\\Compute a Grade.cpp",
+              "ToolTip": "E:\\GitHub\\GPT-Week2\\Compute a Grade\\Compute a Grade\\Compute a Grade.cpp",
+              "RelativeToolTip": "Compute a Grade\\Compute a Grade.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T16:11:39.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

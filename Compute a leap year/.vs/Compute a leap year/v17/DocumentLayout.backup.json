@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\GitHub\\GPT-Week2\\Compute a leap year\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{68F68551-38B7-49CC-98D5-2F03061DFA0B}|Compute a leap year\\Compute a leap year.vcxproj|E:\\GitHub\\GPT-Week2\\Compute a leap year\\Compute a leap year\\Compute a leap year.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{68F68551-38B7-49CC-98D5-2F03061DFA0B}|Compute a leap year\\Compute a leap year.vcxproj|solutionrelative:Compute a leap year\\Compute a leap year.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Compute a leap year.cpp",
+              "DocumentMoniker": "E:\\GitHub\\GPT-Week2\\Compute a leap year\\Compute a leap year\\Compute a leap year.cpp",
+              "RelativeDocumentMoniker": "Compute a leap year\\Compute a leap year.cpp",
+              "ToolTip": "E:\\GitHub\\GPT-Week2\\Compute a leap year\\Compute a leap year\\Compute a leap year.cpp",
+              "RelativeToolTip": "Compute a leap year\\Compute a leap year.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-05T15:05:23.354Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
